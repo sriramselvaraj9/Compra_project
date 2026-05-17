@@ -1,0 +1,24 @@
+{
+  "name": "layout-agent",
+  "version": "1.0.0",
+  "description": "Chat-Based Layout Agent - NxtWave Assignment",
+  "private": true,
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "dev": "npm run dev-backend & npm run dev-frontend",
+    "dev-backend": "cd server && npm run dev",
+    "dev-frontend": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "layout",
+    "design",
+    "ai",
+    "chat",
+    "react",
+    "express",
+    "claude"
+  ],
+  "author": "",
+  "license": "ISC"
+}

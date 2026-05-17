@@ -1,0 +1,139 @@
+{
+  "artboard": {
+    "id": "artboard-1",
+    "width": 1080,
+    "height": 1080,
+    "name": "Instagram Post"
+  },
+  "nodes": [
+    {
+      "id": "background-1",
+      "name": "Background",
+      "type": "shape",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "style": {
+        "fill": "#f5f5f5",
+        "stroke": "none"
+      }
+    },
+    {
+      "id": "product-image-1",
+      "name": "Product Image",
+      "type": "image",
+      "x": 150,
+      "y": 200,
+      "width": 780,
+      "height": 500,
+      "nx": 0.139,
+      "ny": 0.185,
+      "nw": 0.722,
+      "nh": 0.463,
+      "style": {
+        "fill": "#e0e0e0",
+        "border": "2px solid #ccc"
+      },
+      "data": {
+        "src": "https://via.placeholder.com/780x500?text=Premium+Product"
+      }
+    },
+    {
+      "id": "headline-1",
+      "name": "Headline",
+      "type": "text",
+      "x": 80,
+      "y": 730,
+      "width": 920,
+      "height": 100,
+      "nx": 0.074,
+      "ny": 0.676,
+      "nw": 0.852,
+      "nh": 0.093,
+      "style": {
+        "fontSize": 48,
+        "fontWeight": "bold",
+        "fill": "#000",
+        "textAlign": "center",
+        "fontFamily": "Arial"
+      },
+      "data": {
+        "text": "Luxury Comfort, Surprisingly Attainable"
+      }
+    },
+    {
+      "id": "discount-badge-1",
+      "name": "Discount Badge",
+      "type": "shape",
+      "x": 850,
+      "y": 50,
+      "width": 150,
+      "height": 150,
+      "nx": 0.787,
+      "ny": 0.046,
+      "nw": 0.139,
+      "nh": 0.139,
+      "style": {
+        "fill": "#ff6b6b",
+        "borderRadius": "50%",
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center"
+      }
+    },
+    {
+      "id": "discount-text-1",
+      "name": "Discount Text",
+      "type": "text",
+      "x": 850,
+      "y": 90,
+      "width": 150,
+      "height": 70,
+      "nx": 0.787,
+      "ny": 0.083,
+      "nw": 0.139,
+      "nh": 0.065,
+      "style": {
+        "fontSize": 32,
+        "fontWeight": "bold",
+        "fill": "#fff",
+        "textAlign": "center",
+        "fontFamily": "Arial"
+      },
+      "data": {
+        "text": "20%\nOFF"
+      }
+    },
+    {
+      "id": "cta-1",
+      "name": "Call To Action",
+      "type": "text",
+      "x": 200,
+      "y": 870,
+      "width": 680,
+      "height": 60,
+      "nx": 0.185,
+      "ny": 0.806,
+      "nw": 0.630,
+      "nh": 0.056,
+      "style": {
+        "fontSize": 24,
+        "fontWeight": "600",
+        "fill": "#fff",
+        "textAlign": "center",
+        "fontFamily": "Arial",
+        "backgroundColor": "#2a9d8f",
+        "borderRadius": "8px",
+        "padding": "10px"
+      },
+      "data": {
+        "text": "SHOP NOW"
+      }
+    }
+  ]
+}
